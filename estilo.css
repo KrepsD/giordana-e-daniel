@@ -54,8 +54,7 @@ button { font: inherit; }
   gap: .7rem;
   color: var(--berry);
 }
-.monogram { font: italic 1.95rem/1 var(--serif); white-space: nowrap; }
-.monogram span { margin-inline: .1rem; }
+.monogram { display: block; width: clamp(4.25rem, 6.2vw, 5.5rem); height: auto; }
 .cover-layout {
   display: grid;
   grid-template-columns: .94fr 1.06fr;
@@ -64,15 +63,11 @@ button { font: inherit; }
   width: min(77rem, 100%);
   margin: auto;
 }
-.cover-copy { padding: 1.25rem 0; }
+.cover-copy { min-width: 0; padding: 1.25rem 0; }
 .date { display: flex; align-items: center; gap: .65rem; margin: 0; color: var(--berry); }
 .date::before { content: ""; width: 2rem; border-top: 1px solid var(--terracotta); }
-h1 {
-  margin: .16em 0 .2em;
-  font: 400 clamp(5.1rem, 10.2vw, 10rem)/.82 var(--serif);
-  letter-spacing: -.035em;
-}
-h1 em { color: var(--berry); font-weight: 400; }
+.cover-copy h1 { width: min(100%, 32rem); margin: 1rem 0; }
+.cover-copy picture, .cover-copy img { display: block; width: 100%; height: auto; }
 .place { margin: 0; font-size: clamp(.92rem, 1.4vw, 1.08rem); }
 .artwork { position: relative; padding-top: .75rem; }
 .frames {
@@ -283,15 +278,15 @@ h2 { font: 400 clamp(3rem, 6vw, 5.4rem)/.96 var(--serif); margin: 0 0 1.6rem; }
 .pix-key { display: block; margin-bottom: .85rem; font-size: clamp(1.25rem, 2.5vw, 1.55rem); font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; user-select: all; }
 .copy-status { margin-top: .6rem !important; font-size: .88rem; }
 .copy-status:empty { margin: 0 !important; }
-footer { padding: 1.55rem 1.25rem; text-align: center; font: 400 1.8rem/1 var(--serif); }
-footer a { text-decoration: none; }
-footer em { color: var(--berry); }
+footer { padding: 1.55rem 1.25rem; text-align: center; }
+footer a { display: inline-block; }
+footer img { display: block; width: min(13rem, 75vw); height: auto; }
 @media (max-width: 760px) {
   .cover-layout { grid-template-columns: 1fr; gap: .15rem; text-align: center; }
   .cover-copy { padding: .9rem 0 .05rem; }
   .date { justify-content: center; }
   .date::before { display: none; }
-  h1 { font-size: clamp(2.95rem, 10.3vw, 5.6rem); margin: .12em 0 .18em; line-height: .94; }
+  .cover-copy h1 { margin: .65rem auto .75rem; }
   .frames { height: min(67svh, 36rem, 168vw); }
   .artwork { padding-top: 0; }
   .detail-grid { grid-template-columns: 1fr 1fr; }

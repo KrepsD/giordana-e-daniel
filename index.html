@@ -9,20 +9,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./estilo.css?v=9">
+  <link rel="stylesheet" href="./estilo.css?v=10">
   <script src="./convite.js?v=4" defer></script>
 </head>
 <body>
   <main>
     <section class="cover" id="inicio" aria-labelledby="nomes">
       <header class="cover-header">
-        <span class="monogram" aria-hidden="true">G<span>&amp;</span>D</span>
+        <img class="monogram" src="./artes/monograma-planolla.webp" alt="G&amp;D" width="1388" height="534">
         <span class="label">Convite de casamento</span>
       </header>
       <div class="cover-layout">
         <div class="cover-copy">
           <p class="label date">15 de maio de 2027</p>
-          <h1 id="nomes">Giordana <em>&amp;</em> Daniel</h1>
+          <h1 id="nomes">
+            <picture>
+              <source media="(max-width: 760px)" srcset="./artes/nomes-planolla.webp" width="3391" height="530">
+              <img src="./artes/nomes-planolla-capa.webp" alt="Giordana &amp; Daniel" width="1967" height="973">
+            </picture>
+          </h1>
           <p class="place">Blumenau, Santa Catarina</p>
         </div>
         <div class="artwork" id="arte" data-step="closed">
@@ -103,7 +108,7 @@
           </div>
         </div>
       </section>
-      <footer><a href="#inicio">Giordana <em>&amp;</em> Daniel</a></footer>
+      <footer><a href="#inicio"><img src="./artes/nomes-planolla.webp" alt="Giordana &amp; Daniel" width="3391" height="530"></a></footer>
     </div>
   </main>
 </body>
